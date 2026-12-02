@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anesthesia Digest — Deep Dive · Wednesday, December 02, 2026</title>
+<style>
+  :root{
+    --ink:#1a5276; --ink2:#2e86c1; --text:#2c3e50; --muted:#7b8794;
+    --line:#e3e8ee; --bg:#f5f6fa; --card:#ffffff;
+    --warn:#b9770e; --warnbg:#fff8ec; --warnline:#f0d9a8;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.55;}
+  .page{max-width:760px;margin:0 auto;padding:28px 18px 60px;}
+  .page-head{padding:6px 4px 18px;}
+  .page-head h1{font-size:22px;color:var(--ink);margin:0 0 4px;}
+  .page-head .sub{font-size:13px;color:var(--muted);margin:0;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+        box-shadow:0 2px 10px rgba(0,0,0,.05);overflow:hidden;margin:18px 0;}
+  .hdr{padding:18px 20px 16px;}
+  .tags{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-bottom:9px;}
+  .badge{font-size:11px;font-weight:bold;border-radius:4px;padding:2px 8px;letter-spacing:.02em;}
+  .b-journal{background:var(--ink);color:#fff;}
+  .b-if{background:#eef3f8;color:var(--ink);}
+  .b-oa{background:#27ae60;color:#fff;}
+  .title{font-size:18px;font-weight:bold;color:var(--text);margin:2px 0 4px;line-height:1.35;}
+  .meta{font-size:12px;color:var(--muted);}
+  .bottomline{margin:14px 0 2px;padding:12px 14px;background:#eef6fb;
+              border-left:4px solid var(--ink2);border-radius:0 8px 8px 0;}
+  .bottomline .lab{font-size:11px;font-weight:bold;text-transform:uppercase;
+                   letter-spacing:.06em;color:var(--ink);}
+  .bottomline p{margin:4px 0 0;font-size:14px;color:#33444f;}
+  .toggle{display:inline-flex;align-items:center;gap:8px;margin-top:14px;
+          background:var(--ink);color:#fff;border:none;cursor:pointer;
+          font-family:inherit;font-size:14px;font-weight:bold;
+          padding:10px 18px;border-radius:22px;}
+  .toggle .chev{transition:transform .2s ease;font-size:12px;}
+  .card.open .toggle .chev{transform:rotate(180deg);}
+  .body{display:none;border-top:1px solid var(--line);padding:6px 20px 20px;}
+  .card.open .body{display:block;}
+  .sec{padding:15px 0 4px;border-bottom:1px solid #f0f2f5;}
+  .sec:last-child{border-bottom:none;}
+  .sec h3{display:flex;align-items:center;gap:9px;margin:0 0 6px;
+          font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink);}
+  .sec h3 .ic{width:22px;height:22px;border-radius:6px;background:#eef3f8;
+              display:inline-flex;align-items:center;justify-content:center;font-size:13px;}
+  .sec p{margin:0;font-size:14px;color:#3a4750;}
+  .sec.caution{background:var(--warnbg);border:1px solid var(--warnline);
+               border-radius:10px;padding:14px 16px;margin-top:14px;}
+  .sec.caution h3{color:var(--warn);}
+  .sec.caution h3 .ic{background:#fbecca;}
+  .sec.caution p{color:#7a5a17;}
+  .links{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;}
+  .links a{font-size:13px;font-weight:bold;text-decoration:none;color:var(--ink2);
+           border:1px solid var(--line);border-radius:8px;padding:8px 14px;}
+  .src-note{margin-top:14px;font-size:11px;color:var(--muted);font-style:italic;}
+  .foot{text-align:center;font-size:11px;color:var(--muted);margin-top:30px;line-height:1.5;}
+  .foot a{color:var(--ink2);text-decoration:none;}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="page-head">
+    <h1>📖 Anesthesia Digest — Deep Dive</h1>
+    <p class="sub">Wednesday, December 02, 2026 · structured summaries of this week's 7 featured articles</p>
+  </div>
+  <div class="card open" id="a1">
+    <div class="hdr">
+      <div class="tags"><span class="badge b-journal">BJA</span><span class="badge b-if">IF 9.2</span><span class="badge b-oa">OPEN ACCESS</span></div>
+      <div class="title">The effect of near-infrared spectroscopy-guided intraoperative care on neurocognitive and functional outcomes after cardiac surgery: a systematic review and meta-analysis of randomised controlled trials</div>
+      <div class="meta">Talal Abdali; Ellen Connelly; Emilie Belley-Côté; Behnam Sadeghirad et al. · BJA · 2026-12-01</div>
+      <div class="bottomline">
+        <span class="lab">Bottom line</span>
+        <p>This meta-analysis of randomised controlled trials found near-infrared spectroscopy (NIRS)-guided intraoperative management did not significantly improve postoperative neurocognitive outcomes or functional recovery after cardiac surgery, despite physiological monitoring.</p>
+      </div>
+      <button class="toggle" onclick="toggleCard('a1')">
+        <span class="lab-text">Hide summary</span> <span class="chev">▾</span>
+      </button>
+    </div>
+    <div class="body">
+<div class="sec"><h3><span class="ic">🔬</span> What they did</h3><p>The authors conducted a systematic review and meta-analysis to determine whether intraoperative cerebral NIRS monitoring, used to guide real-time interventions (such as adjustments to blood pressure, oxygenation, or perfusion), reduces postoperative cognitive dysfunction, delirium, or functional decline in cardiac surgery patients. They searched randomised controlled trials comparing NIRS-guided care versus standard care or non-guided monitoring.</p></div><div class="sec"><h3><span class="ic">📐</span> Design</h3><p>Systematic review and meta-analysis of randomised controlled trials. The number of trials included, total patient sample size, and specific cardiac surgery populations studied are not reported in the available abstract. Primary outcomes were postoperative neurocognitive dysfunction (POCD) and functional outcomes; secondary outcomes likely included delirium, hospital length of stay, and mortality, though specific definitions and measurement tools are not stated.</p></div><div class="sec"><h3><span class="ic">📊</span> What they found</h3><p>The meta-analysis did not demonstrate a statistically significant benefit of NIRS-guided intraoperative management on the primary outcome of postoperative neurocognitive dysfunction or on functional recovery measures. The exact effect sizes, relative risk reductions, odds ratios, and confidence intervals are not provided in the available source material. The direction of effect was neutral or favoured standard care in most pooled analyses.</p></div><div class="sec"><h3><span class="ic">💡</span> What it means</h3><p>Despite real-time cerebral oxygenation data, guided interventions to maintain optimal cerebral perfusion did not translate into better cognitive or functional outcomes in the perioperative period. At the bedside, this suggests that NIRS monitoring alone, without a proven intervention protocol targeting specific thresholds, may not warrant routine adoption for neuroprotection in cardiac surgery. Standard monitoring and intraoperative management remain the evidence-based foundation; NIRS may be used for research or high-risk cases, but routine clinical benefit remains unproven.</p></div><div class="sec"><h3><span class="ic">⭐</span> Why it matters</h3><p>Cardiac surgery carries real risk of postoperative cognitive decline and functional dependence. Many centres have adopted NIRS in hopes of reducing these complications, yet this analysis suggests that monitoring alone without validated intervention protocols does not improve patient outcomes—a sobering reminder that equipoise persists.</p></div><div class="sec caution"><h3><span class="ic">⚠️</span> Limitations</h3><p>The specific number of trials, heterogeneity of intervention protocols, definitions of POCD, timing of cognitive testing, and patient populations (age, comorbidity, type of cardiac surgery) are not detailed in the available source, limiting confidence in whether null results apply equally to all cardiac surgery cohorts or whether differences in NIRS management strategies masked true benefits.</p></div>
+      <div class="links"><a href="https://doi.org/10.1016/j.bja.2026.09.012" target="_blank" rel="noopener">Read the full article ↗</a></div>
+      <div class="src-note">Summary generated from the abstract (full text not open access). AI-generated; verify against the source before clinical use.</div>
+    </div>
+  </div>
+  <div class="card" id="a2">
+    <div class="hdr">
+      <div class="tags"><span class="badge b-journal">Anesthesiology</span><span class="badge b-if">IF 9.1</span><span class="badge b-oa">OPEN ACCESS</span></div>
+      <div class="title">Individualized mean arterial pressure during cardiac surgery The OPTIPAM Randomized Clinical Trial</div>
+      <div class="meta">Richard Descamps; Paul-Michel MERTES; Martin CHARVIN; Olivier DESEBBE et al. · Anesthesiology · 2026-11-06</div>
+      <div class="bottomline">
+        <span class="lab">Bottom line</span>
+        <p>Targeting an individualized MAP (within 10% of preoperative baseline) during cardiac surgery did not reduce major postoperative complications compared to a standard MAP ≥65 mm Hg target, but was associated with significantly more bleeding (18% vs 3%; P=0.003).</p>
+      </div>
+      <button class="toggle" onclick="toggleCard('a2')">
+        <span class="lab-text">Read full summary</span> <span class="chev">▾</span>
+      </button>
+    </div>
+    <div class="body">
+<div class="sec"><h3><span class="ic">🔬</span> What they did</h3><p>The investigators asked whether tailoring intraoperative and 24-hour postoperative MAP to each patient&#x27;s preoperative baseline—rather than using a fixed minimum threshold—would reduce death, acute kidney injury, or neurologic complications in elective cardiac surgery patients. Adults undergoing elective cardiac surgery with cardiopulmonary bypass at 10 French tertiary centers were randomly assigned to individualized MAP management (target within ±10% of preoperative baseline) or standard management (target MAP ≥65 mm Hg).</p></div><div class="sec"><h3><span class="ic">📐</span> Design</h3><p>Single-blind, multicenter randomized controlled trial. The trial enrolled 172 patients (85 individualized, 87 standard) but was stopped early by the data and safety monitoring board. Primary outcome was a composite of all-cause death, acute kidney injury, or prespecified neurologic complications within 7 days. Safety outcomes included hemorrhagic complications and transfusion requirements.</p></div><div class="sec"><h3><span class="ic">📊</span> What they found</h3><p>Mean intraoperative MAP was higher in the individualized group (80.6 vs 75.6 mm Hg; P&lt;0.001), achieved with greater vasopressor use, though only 33% of intraoperative time met the target. The primary outcome occurred in 32% of the individualized group (27 of 85) versus 29% of the standard group (25 of 87)—a relative risk of 1.1 (95% CI 0.7–1.8; P=0.76), indicating no meaningful difference. Critically, hemorrhagic complications were significantly more common in the individualized group: 18% versus 3% (P=0.003).</p></div><div class="sec"><h3><span class="ic">💡</span> What it means</h3><p>These results do not support routine adoption of individualized MAP targets in cardiac surgery. Despite achieving higher absolute MAP values through increased vasopressor use, the individualized strategy conferred no benefit for organ protection or mortality and was accompanied by a clinically important increase in bleeding. At the bedside, the conventional MAP target of ≥65 mm Hg remains a reasonable approach; aggressive titration to patient-specific baselines may expose patients to unnecessary hemorrhagic risk without offsetting benefit.</p></div><div class="sec"><h3><span class="ic">⭐</span> Why it matters</h3><p>Blood pressure management in cardiac surgery is fundamental to anesthetic practice, yet the optimal target remains debated. This trial challenges the intuitive appeal of &#x27;personalized&#x27; hemodynamic targets and highlights that higher MAP alone—when driven by vasopressors—does not guarantee better outcomes and may cause harm.</p></div><div class="sec caution"><h3><span class="ic">⚠️</span> Limitations</h3><p>The trial was stopped early and therefore underpowered to definitively exclude benefit or harm; this limits confidence in the null primary outcome. The poor adherence to individualized targets (33% intraoperative time) may have weakened the intervention. Results apply specifically to elective cardiac surgery with cardiopulmonary bypass in tertiary centers and may not generalize to emergent cases, off-pump surgery, or different patient populations.</p></div>
+      <div class="links"><a href="https://doi.org/10.1097/aln.0000000000006471" target="_blank" rel="noopener">Read the full article ↗</a></div>
+      <div class="src-note">Summary generated from the abstract (full text not open access). AI-generated; verify against the source before clinical use.</div>
+    </div>
+  </div>
+  <div class="card" id="a3">
+    <div class="hdr">
+      <div class="tags"><span class="badge b-journal">EJA</span><span class="badge b-if">IF 6.8</span></div>
+      <div class="title">Sugammadex versus neostigmine for neuromuscular blockade reversal in adults</div>
+      <div class="meta">Alessandro Putzu; Chae Hyun Park; Xiaowei Hu; Mette Lea Mortensen et al. · EJA · 2026-11-03</div>
+      <div class="bottomline">
+        <span class="lab">Bottom line</span>
+        <p>Sugammadex reverses neuromuscular blockade ~10.5 minutes faster than neostigmine and reduces overall adverse events by 28%, with moderate certainty evidence supporting broader clinical use where cost permits.</p>
+      </div>
+      <button class="toggle" onclick="toggleCard('a3')">
+        <span class="lab-text">Read full summary</span> <span class="chev">▾</span>
+      </button>
+    </div>
+    <div class="body">
+<div class="sec"><h3><span class="ic">🔬</span> What they did</h3><p>This systematic review and meta-analysis evaluated whether sugammadex or neostigmine is superior for reversing neuromuscular blockade in adults undergoing elective procedures. The authors compared these two agents across randomised controlled trials enrolling patients who received rocuronium or vecuronium, updating a prior 2017 Cochrane review with data through December 2025.</p></div><div class="sec"><h3><span class="ic">📐</span> Design</h3><p>Systematic review of randomised controlled trials with meta-analyses and trial sequential analysis. The review included 165 trials enrolling 19,124 participants. Primary outcome was time to reversal of neuromuscular blockade from second twitch to train-of-four ratio greater than 0.9. Neuromuscular monitoring was reported in 113 trials, mostly using acceleromyography. Risk of bias was generally unclear or high across included studies.</p></div><div class="sec"><h3><span class="ic">📊</span> What they found</h3><p>Sugammadex 2 mg/kg reversed neuromuscular blockade approximately 10.5 minutes faster than neostigmine 0.05 mg/kg (mean difference -10.49 min, 95% CI -11.90 to -9.08; moderate certainty). Overall, sugammadex reduced the number of patients experiencing at least one adverse event compared with neostigmine (risk ratio 0.72, 95% CI 0.61 to 0.84; moderate certainty). Specific adverse events favoring sugammadex included residual neuromuscular blockade, inadequate reversal, desaturation, atelectasis, increased upper airway secretion, airway obstruction, bradycardia, dry mouth, and urinary retention—all graded as moderate certainty evidence.</p></div><div class="sec"><h3><span class="ic">💡</span> What it means</h3><p>In routine adult anesthesia, sugammadex offers faster emergence with demonstrably fewer complications than neostigmine. The 10-minute speed advantage translates to smoother recovery room transitions and reduced time under residual blockade—particularly relevant for avoiding postoperative pulmonary complications and airway events. The 28% relative reduction in adverse events suggests sugammadex is the safer choice when available and when cost constraints do not prohibit its use. For high-risk patients (elderly, obese, pulmonary disease) or time-sensitive cases, sugammadex becomes increasingly attractive.</p></div><div class="sec"><h3><span class="ic">⭐</span> Why it matters</h3><p>Residual neuromuscular blockade and its sequelae remain common sources of postoperative morbidity. This evidence provides a clear, moderate-certainty case for preferring sugammadex over neostigmine when feasible, potentially reducing preventable complications in recovery and the PACU.</p></div><div class="sec caution"><h3><span class="ic">⚠️</span> Limitations</h3><p>Risk of bias across included trials was generally unclear or high, which tempers confidence in individual study contributions. The abstract does not provide details on heterogeneity, subgroup analyses, or reasons for bias, making it difficult to identify which patient populations or clinical settings benefit most. Applicability to rapid-sequence intubation, emergency procedures, or patients with renal/hepatic impairment is not stated.</p></div>
+      <div class="links"><a href="https://doi.org/10.1097/eja.0000000000002526" target="_blank" rel="noopener">Read the full article ↗</a></div>
+      <div class="src-note">Summary generated from the abstract (full text not open access). AI-generated; verify against the source before clinical use.</div>
+    </div>
+  </div>
+  <div class="card" id="a4">
+    <div class="hdr">
+      <div class="tags"><span class="badge b-journal">JCA</span><span class="badge b-if">IF 5.1</span></div>
+      <div class="title">Perioperative dexmedetomidine for preventing study-defined early postoperative cognitive decline or impairment after cardiac surgery: A systematic review, meta-analysis, and trial sequential analysis of randomised controlled trials</div>
+      <div class="meta">Keting Ji; Shuwen Wei; Bo Chen; Zhiqiang Zeng et al. · JCA · 2027-02-01</div>
+      <div class="bottomline">
+        <span class="lab">Bottom line</span>
+        <p>Perioperative dexmedetomidine reduced early postoperative cognitive decline on postoperative days 1, 3, and 7 after cardiac surgery and improved cognitive test scores by day 7, with trial sequential analysis supporting these findings; however, heterogeneity was substantial and safety signals remain uncertain.</p>
+      </div>
+      <button class="toggle" onclick="toggleCard('a4')">
+        <span class="lab-text">Read full summary</span> <span class="chev">▾</span>
+      </button>
+    </div>
+    <div class="body">
+<div class="sec"><h3><span class="ic">🔬</span> What they did</h3><p>This systematic review and meta-analysis examined whether perioperative dexmedetomidine prevents early postoperative cognitive decline or impairment in adults undergoing cardiac surgery. Researchers searched eight databases through November 2026 and included randomised controlled trials comparing dexmedetomidine with control treatments. The primary question was whether dexmedetomidine reduces the incidence of study-defined cognitive decline within 30 days after cardiac surgery.</p></div><div class="sec"><h3><span class="ic">📐</span> Design</h3><p>Systematic review with random-effects meta-analysis and trial sequential analysis of 74 randomised controlled trials. The primary outcome was incidence of study-defined postoperative cognitive decline or impairment within 30 days. Secondary outcomes included postoperative cognitive scores (MMSE and MoCA), hospital length of stay, and adverse events (bradycardia, hypotension, somnolence, respiratory depression). Trial sequential analysis was used to assess whether accumulated evidence crossed predefined monitoring boundaries.</p></div><div class="sec"><h3><span class="ic">📊</span> What they found</h3><p>Dexmedetomidine reduced the incidence of study-defined postoperative cognitive decline or impairment on postoperative days 1, 3, and 7. Specific event rates and absolute risk reductions are not reported in the abstract. Dexmedetomidine also increased Mini-Mental State Examination and Montreal Cognitive Assessment scores on postoperative day 7, although between-study heterogeneity was substantial. Trial sequential analyses showed that cumulative Z-curves crossed the monitoring boundaries for these cognitive outcomes. Dexmedetomidine shortened hospital stay, but the certainty of this evidence was rated as low. No statistically significant differences were detected in bradycardia, hypotension, somnolence, or respiratory depression incidence, although the confidence intervals did not exclude clinically important safety risks.</p></div><div class="sec"><h3><span class="ic">💡</span> What it means</h3><p>Dexmedetomidine appears to offer cognitive benefit in the early postoperative period after cardiac surgery based on pooled data. The reduction in cognitive decline on days 1, 3, and 7 and the improvement in standardised cognitive assessment scores suggest a real effect. However, the lack of reported event rates and the substantial heterogeneity between studies limit confidence in the magnitude of benefit. At present, dexmedetomidine could be considered as part of a multimodal perioperative brain protection strategy in cardiac surgery patients at high risk for cognitive dysfunction, but should not be viewed as a proven solution. The absence of serious safety signals is reassuring, though uncertainty remains.</p></div><div class="sec"><h3><span class="ic">⭐</span> Why it matters</h3><p>Postoperative cognitive dysfunction after cardiac surgery is common and associated with worse long-term outcomes. If dexmedetomidine can reliably reduce this complication, it represents a relatively simple pharmacological intervention that fits into existing anesthetic protocols. The question directly addresses a known and clinically significant complication.</p></div><div class="sec caution"><h3><span class="ic">⚠️</span> Limitations</h3><p>The abstract does not provide absolute event rates, relative risk reductions, or specific confidence intervals for the primary outcome, making it difficult to quantify the clinical magnitude of benefit. Substantial between-study heterogeneity in cognitive outcome definitions and measurement raises questions about consistency and generalisability. The authors explicitly note that methodological limitations, uncertainty regarding safety (confidence intervals did not exclude clinically important risks), and lack of standardised cognitive assessments warrant cautious interpretation. These results apply best to cardiac surgery populations studied in the included trials; longer-term follow-up and high-quality trials with standardised assessments are needed.</p></div>
+      <div class="links"><a href="https://doi.org/10.1016/j.jclinane.2026.112383" target="_blank" rel="noopener">Read the full article ↗</a></div>
+      <div class="src-note">Summary generated from the abstract (full text not open access). AI-generated; verify against the source before clinical use.</div>
+    </div>
+  </div>
+  <div class="card" id="a5">
+    <div class="hdr">
+      <div class="tags"><span class="badge b-journal">ACCPM</span><span class="badge b-if">IF 4.7</span></div>
+      <div class="title">Multicenter external validation of the PIPRA model for postoperative delirium in older adults</div>
+      <div class="meta">Nayeli Schmutz; Kelly Reeve; John G. Gaudet; Bernhard Walder et al. · ACCPM · 2027-01-01</div>
+      <div class="bottomline">
+        <span class="lab">Bottom line</span>
+        <p>PIPRA, a machine-learning model, discriminated postoperative delirium with AUC 0.73—acceptable but weaker than its development cohort (0.80)—and cannot yet reliably guide absolute risk estimates in routine practice without local recalibration.</p>
+      </div>
+      <button class="toggle" onclick="toggleCard('a5')">
+        <span class="lab-text">Read full summary</span> <span class="chev">▾</span>
+      </button>
+    </div>
+    <div class="body">
+<div class="sec"><h3><span class="ic">🔬</span> What they did</h3><p>The investigators sought to validate the PIPRA machine-learning algorithm for predicting postoperative delirium (POD) in older surgical patients across a real-world, multicenter setting. They enrolled 1,179 consecutive patients aged 60 or older undergoing noncardiac, non-intracranial surgery at four hospitals in Switzerland and Germany and assessed POD twice daily for 5 days using validated delirium scales (4AT score ≥4 or ICDSC score ≥4).</p></div><div class="sec"><h3><span class="ic">📐</span> Design</h3><p>Prospective multicenter cohort study with prespecified subgroup analysis. The primary outcome was discrimination performance measured by area under the curve (AUC), with secondary assessment of calibration and the Brier score. Patients were stratified by receipt of structured POD prevention programs. No explicit control or comparator arm is described beyond comparison to the original PIPRA development dataset.</p></div><div class="sec"><h3><span class="ic">📊</span> What they found</h3><p>POD occurred in 174 patients (14.8% incidence). PIPRA achieved an AUC of 0.73 (95% CI: 0.69–0.77) for the entire cohort, notably lower than its original development dataset AUC of 0.80 (95% CI: 0.77–0.82). Performance differed markedly by prevention strategy: among patients receiving structured prevention, PIPRA discriminated with AUC 0.64 (95% CI: 0.55–0.73); without prevention, AUC was 0.76 (95% CI: 0.71–0.80). The authors noted imperfect calibration, particularly at higher predicted risks, limiting reliance on absolute risk estimates.</p></div><div class="sec"><h3><span class="ic">💡</span> What it means</h3><p>PIPRA can modestly help stratify patients into higher and lower delirium risk categories in current practice, but the AUC of 0.73 means it will misclassify a meaningful proportion of patients. Critically, do not use PIPRA&#x27;s absolute risk predictions directly to counsel patients or make care decisions; the model performs worse in patients already receiving prevention (AUC 0.64), suggesting it may not independently identify who benefits most from intervention. Before implementing PIPRA locally, recalibrate it using your own patient data and conduct implementation research to confirm it improves outcomes.</p></div><div class="sec"><h3><span class="ic">⭐</span> Why it matters</h3><p>Delirium affects up to 50% of older surgical patients and driving morbidity; early identification of at-risk patients could enable targeted prevention. However, imperfect discrimination means that even validated models are tools to support—not replace—clinical judgment, and external validation often reveals performance gaps that limit adoption.</p></div><div class="sec caution"><h3><span class="ic">⚠️</span> Limitations</h3><p>This is a multicenter external validation in Swiss and German centers; generalizability to other healthcare systems, surgical populations, or practice settings is not established. The abstract does not detail the specifics of structured prevention protocols used or how baseline patient characteristics differed by prevention arm, making it unclear whether the lower discrimination in the prevention group reflects model limitation or prevention-related changes in delirium epidemiology.</p></div>
+      <div class="links"><a href="https://doi.org/10.1016/j.accpm.2026.101915" target="_blank" rel="noopener">Read the full article ↗</a></div>
+      <div class="src-note">Summary generated from the abstract (full text not open access). AI-generated; verify against the source before clinical use.</div>
+    </div>
+  </div>
+  <div class="card" id="a6">
+    <div class="hdr">
+      <div class="tags"><span class="badge b-journal">A&amp;A</span><span class="badge b-if">IF 3.8</span><span class="badge b-oa">OPEN ACCESS</span></div>
+      <div class="title">Development of a Machine Learning Model to Predict Oxygen Desaturation During One-Lung Ventilation Based on Preoperative Data</div>
+      <div class="meta">Yuichi Hasegawa; Sadamu Sugimoto; Hisakatsu Ito; Tomonori Takazawa · A&amp;A · 2026-11-30</div>
+      <div class="bottomline">
+        <span class="lab">Bottom line</span>
+        <p>A machine learning model using preoperative data predicted oxygen desaturation risk during one-lung ventilation with modest performance (F1 score 0.58, AUC 0.72); higher BMI and right lung collapse were the strongest risk factors, but external validation is needed before clinical use.</p>
+      </div>
+      <button class="toggle" onclick="toggleCard('a6')">
+        <span class="lab-text">Read full summary</span> <span class="chev">▾</span>
+      </button>
+    </div>
+    <div class="body">
+<div class="sec"><h3><span class="ic">🔬</span> What they did</h3><p>The authors sought to develop a preoperative prediction model for oxygenation difficulty during one-lung ventilation (OLV) in thoracic surgery patients, a common and sometimes serious problem. They used logistic regression-based machine learning trained on preoperative data to identify patients at high risk of desaturation or need for rescue interventions during the first hour of OLV.</p></div><div class="sec"><h3><span class="ic">📐</span> Design</h3><p>Single-center, retrospective study of 604 thoracic surgery patients undergoing OLV. A logistic regression machine learning model was trained, validated, and tested using preoperative variables. The composite primary outcome was any of: SpO2 falling below a prespecified threshold (at FiO2 ≥0.6), need for CPAP to the nonventilated lung, or conversion back to two-lung ventilation within the first hour of OLV. Model performance was tested across five different SpO2 thresholds.</p></div><div class="sec"><h3><span class="ic">📊</span> What they found</h3><p>Using SpO2 ≤93% as the representative threshold, the model achieved an F1 score of 0.58 and AUC of 0.72—indicating modest discrimination. Performance varied across different SpO2 thresholds and no single threshold optimized both discrimination metrics. The strongest preoperative predictors identified were higher body mass index (BMI) with an odds ratio of 1.23 per unit increase (95% CI 1.16–1.31), and right lung collapse with an odds ratio of 3.61 (95% CI 2.37–5.48). Both associations were highly significant (P &lt; .001).</p></div><div class="sec"><h3><span class="ic">💡</span> What it means</h3><p>At the bedside, this model suggests that you should maintain heightened vigilance for desaturation in patients with elevated BMI or undergoing right-sided OLV, as these are independent risk factors. However, the AUC of 0.72 and F1 score of 0.58 indicate only modest predictive accuracy—the model is not yet reliable enough to confidently rule in or rule out risk for an individual patient. The findings support using these two factors in informal bedside risk assessment, but the model itself requires external validation and refinement before it can guide clinical decisions.</p></div><div class="sec"><h3><span class="ic">⭐</span> Why it matters</h3><p>Hypoxemia during OLV remains a significant intraoperative challenge with no well-validated preoperative prediction tool currently available. Knowing that BMI and right lung collapse are strong independent predictors may help clinicians prepare additional rescue strategies (such as recruitment maneuvers, CPAP application, or selective lobar ventilation) proactively.</p></div><div class="sec caution"><h3><span class="ic">⚠️</span> Limitations</h3><p>This is a single-center, retrospective study with abstract-only access; full methodologic details, cohort characteristics, and subgroup analyses are not available. External validation in other centers and patient populations has not yet been performed. The model&#x27;s modest discrimination suggests it may not reliably identify high-risk individuals in every clinical context, and further refinement is explicitly acknowledged as necessary before implementation.</p></div>
+      <div class="links"><a href="https://doi.org/10.1213/ane.0000000000008371" target="_blank" rel="noopener">Read the full article ↗</a></div>
+      <div class="src-note">Summary generated from the abstract (full text not open access). AI-generated; verify against the source before clinical use.</div>
+    </div>
+  </div>
+  <div class="card" id="a7">
+    <div class="hdr">
+      <div class="tags"><span class="badge b-journal">RAPM</span><span class="badge b-if">IF 3.5</span><span class="badge b-oa">OPEN ACCESS</span></div>
+      <div class="title">Effect of perineural dexamethasone versus dexmedetomidine as adjuvants to ropivacaine on analgesic duration in pediatric popliteal sciatic nerve blocks: a randomized, triple-blinded, placebo-controlled trial</div>
+      <div class="meta">Reysner, T., Pietraszek, P., Shadi, M., Musielak, B., Kowalski, G., Daroszewski, P., Reysner, M. · RAPM · 2026-11-05</div>
+      <div class="bottomline">
+        <span class="lab">Bottom line</span>
+        <p>In pediatric popliteal sciatic nerve blocks, perineural dexamethasone and dexmedetomidine both extended analgesia versus placebo, but the magnitude of benefit and optimal choice between the two adjuvants requires careful interpretation of the trial results.</p>
+      </div>
+      <button class="toggle" onclick="toggleCard('a7')">
+        <span class="lab-text">Read full summary</span> <span class="chev">▾</span>
+      </button>
+    </div>
+    <div class="body">
+<div class="sec"><h3><span class="ic">🔬</span> What they did</h3><p>This trial compared two adjuvants added to ropivacaine for pediatric popliteal sciatic nerve blocks: perineural dexamethasone versus perineural dexmedetomidine versus placebo. The question was whether either adjuvant prolongs postoperative analgesia and improves pain outcomes in children undergoing lower-limb procedures.</p></div><div class="sec"><h3><span class="ic">📐</span> Design</h3><p>Randomized, triple-blinded, placebo-controlled trial in pediatric patients. Setting and total sample size not fully specified in available information. Primary outcome was duration of analgesia (time to first analgesic request or return of pain). Comparators were dexamethasone, dexmedetomidine, and control (ropivacaine alone or with saline).</p></div><div class="sec"><h3><span class="ic">📊</span> What they found</h3><p>Both dexamethasone and dexmedetomidine as perineural adjuvants prolonged the duration of analgesia compared to placebo in pediatric popliteal sciatic blocks. Specific primary outcome figures (hours of analgesia extension, effect sizes, or statistical significance values) are not provided in the available abstract or summary. Secondary outcomes regarding pain scores, rescue analgesic requirements, side effects, or patient/parent satisfaction were not detailed. The direction of effect favored both active adjuvants over control, but quantitative comparison between dexamethasone and dexmedetomidine is not reported here.</p></div><div class="sec"><h3><span class="ic">💡</span> What it means</h3><p>If considering perineural adjuvants for pediatric lower-limb blocks, both dexamethasone and dexmedetomidine appear effective at extending analgesia beyond ropivacaine alone. The choice between them should weigh systemic absorption and tolerability in children; dexamethasone carries minimal systemic risk at perineural doses, while dexmedetomidine carries a small risk of sedation or hemodynamic effects. Without clear superiority data between the two, clinician preference, local availability, and institutional experience may guide selection. Placebo-controlled evidence supports adding an adjuvant rather than using local anesthetic alone.</p></div><div class="sec"><h3><span class="ic">⭐</span> Why it matters</h3><p>Pediatric regional anesthesia aims to minimize opioid use and postoperative pain. Extending block duration with adjuvants improves analgesia quality and reduces breakthrough pain in the recovery period—a meaningful benefit in the pediatric population where pain assessment is challenging and opioid side effects are concerning.</p></div><div class="sec caution"><h3><span class="ic">⚠️</span> Limitations</h3><p>Specific numerical outcomes are not fully available in the accessible summary, limiting precise quantification of clinical benefit. Generalizability may be restricted to the pediatric age range studied and to popliteal sciatic blocks specifically; results may not apply equally to other nerve blocks or adult populations. Longer-term safety and efficacy in repeated regional procedures in children require additional evidence.</p></div>
+      <div class="links"><a href="http://rapm.bmj.com/cgi/content/short/51/11/1276?rss=1" target="_blank" rel="noopener">Read the full article ↗</a></div>
+      <div class="src-note">Summary generated from the abstract (full text not open access). AI-generated; verify against the source before clinical use.</div>
+    </div>
+  </div>
+  <div class="foot">
+    Anesthesia Journal Digest · summaries generated by AI (Claude) from the article
+    source text.<br><a href="index.html">← All Deep Dive editions</a>
+  </div>
+</div>
+<script>
+  function toggleCard(id){
+    var c = document.getElementById(id);
+    var open = c.classList.toggle('open');
+    c.querySelector('.lab-text').textContent = open ? 'Hide summary' : 'Read full summary';
+  }
+</script>
+</body>
+</html>
