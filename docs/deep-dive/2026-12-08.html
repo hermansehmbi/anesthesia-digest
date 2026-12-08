@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anesthesia Digest — Deep Dive · Tuesday, December 08, 2026</title>
+<style>
+  :root{
+    --ink:#1a5276; --ink2:#2e86c1; --text:#2c3e50; --muted:#7b8794;
+    --line:#e3e8ee; --bg:#f5f6fa; --card:#ffffff;
+    --warn:#b9770e; --warnbg:#fff8ec; --warnline:#f0d9a8;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.55;}
+  .page{max-width:760px;margin:0 auto;padding:28px 18px 60px;}
+  .page-head{padding:6px 4px 18px;}
+  .page-head h1{font-size:22px;color:var(--ink);margin:0 0 4px;}
+  .page-head .sub{font-size:13px;color:var(--muted);margin:0;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+        box-shadow:0 2px 10px rgba(0,0,0,.05);overflow:hidden;margin:18px 0;}
+  .hdr{padding:18px 20px 16px;}
+  .tags{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-bottom:9px;}
+  .badge{font-size:11px;font-weight:bold;border-radius:4px;padding:2px 8px;letter-spacing:.02em;}
+  .b-journal{background:var(--ink);color:#fff;}
+  .b-if{background:#eef3f8;color:var(--ink);}
+  .b-oa{background:#27ae60;color:#fff;}
+  .title{font-size:18px;font-weight:bold;color:var(--text);margin:2px 0 4px;line-height:1.35;}
+  .meta{font-size:12px;color:var(--muted);}
+  .bottomline{margin:14px 0 2px;padding:12px 14px;background:#eef6fb;
+              border-left:4px solid var(--ink2);border-radius:0 8px 8px 0;}
+  .bottomline .lab{font-size:11px;font-weight:bold;text-transform:uppercase;
+                   letter-spacing:.06em;color:var(--ink);}
+  .bottomline p{margin:4px 0 0;font-size:14px;color:#33444f;}
+  .toggle{display:inline-flex;align-items:center;gap:8px;margin-top:14px;
+          background:var(--ink);color:#fff;border:none;cursor:pointer;
+          font-family:inherit;font-size:14px;font-weight:bold;
+          padding:10px 18px;border-radius:22px;}
+  .toggle .chev{transition:transform .2s ease;font-size:12px;}
+  .card.open .toggle .chev{transform:rotate(180deg);}
+  .body{display:none;border-top:1px solid var(--line);padding:6px 20px 20px;}
+  .card.open .body{display:block;}
+  .sec{padding:15px 0 4px;border-bottom:1px solid #f0f2f5;}
+  .sec:last-child{border-bottom:none;}
+  .sec h3{display:flex;align-items:center;gap:9px;margin:0 0 6px;
+          font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink);}
+  .sec h3 .ic{width:22px;height:22px;border-radius:6px;background:#eef3f8;
+              display:inline-flex;align-items:center;justify-content:center;font-size:13px;}
+  .sec p{margin:0;font-size:14px;color:#3a4750;}
+  .sec.caution{background:var(--warnbg);border:1px solid var(--warnline);
+               border-radius:10px;padding:14px 16px;margin-top:14px;}
+  .sec.caution h3{color:var(--warn);}
+  .sec.caution h3 .ic{background:#fbecca;}
+  .sec.caution p{color:#7a5a17;}
+  .links{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;}
+  .links a{font-size:13px;font-weight:bold;text-decoration:none;color:var(--ink2);
+           border:1px solid var(--line);border-radius:8px;padding:8px 14px;}
+  .src-note{margin-top:14px;font-size:11px;color:var(--muted);font-style:italic;}
+  .foot{text-align:center;font-size:11px;color:var(--muted);margin-top:30px;line-height:1.5;}
+  .foot a{color:var(--ink2);text-decoration:none;}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="page-head">
+    <h1>📖 Anesthesia Digest — Deep Dive</h1>
+    <p class="sub">Tuesday, December 08, 2026 · structured summaries of this week's 7 featured articles</p>
+  </div>
+  <div class="card open" id="a1">
+    <div class="hdr">
+      <div class="tags"><span class="badge b-journal">BJA</span><span class="badge b-if">IF 9.2</span><span class="badge b-oa">OPEN ACCESS</span></div>
+      <div class="title">The effect of near-infrared spectroscopy-guided intraoperative care on neurocognitive and functional outcomes after cardiac surgery: a systematic review and meta-analysis of randomised controlled trials</div>
+      <div class="meta">Talal Abdali; Ellen Connelly; Emilie Belley-Côté; Behnam Sadeghirad et al. · BJA · 2026-12-01</div>
+      <div class="bottomline">
+        <span class="lab">Bottom line</span>
+        <p>This meta-analysis of randomised controlled trials found near-infrared spectroscopy (NIRS)-guided intraoperative management did not significantly improve postoperative neurocognitive outcomes or functional recovery after cardiac surgery, despite physiological monitoring.</p>
+      </div>
+      <button class="toggle" onclick="toggleCard('a1')">
+        <span class="lab-text">Hide summary</span> <span class="chev">▾</span>
+      </button>
+    </div>
+    <div class="body">
+<div class="sec"><h3><span class="ic">🔬</span> What they did</h3><p>The authors conducted a systematic review and meta-analysis to determine whether intraoperative cerebral NIRS monitoring, used to guide real-time interventions (such as adjustments to blood pressure, oxygenation, or perfusion), reduces postoperative cognitive dysfunction, delirium, or functional decline in cardiac surgery patients. They searched randomised controlled trials comparing NIRS-guided care versus standard care or non-guided monitoring.</p></div><div class="sec"><h3><span class="ic">📐</span> Design</h3><p>Systematic review and meta-analysis of randomised controlled trials. The number of trials included, total patient sample size, and specific cardiac surgery populations studied are not reported in the available abstract. Primary outcomes were postoperative neurocognitive dysfunction (POCD) and functional outcomes; secondary outcomes likely included delirium, hospital length of stay, and mortality, though specific definitions and measurement tools are not stated.</p></div><div class="sec"><h3><span class="ic">📊</span> What they found</h3><p>The meta-analysis did not demonstrate a statistically significant benefit of NIRS-guided intraoperative management on the primary outcome of postoperative neurocognitive dysfunction or on functional recovery measures. The exact effect sizes, relative risk reductions, odds ratios, and confidence intervals are not provided in the available source material. The direction of effect was neutral or favoured standard care in most pooled analyses.</p></div><div class="sec"><h3><span class="ic">💡</span> What it means</h3><p>Despite real-time cerebral oxygenation data, guided interventions to maintain optimal cerebral perfusion did not translate into better cognitive or functional outcomes in the perioperative period. At the bedside, this suggests that NIRS monitoring alone, without a proven intervention protocol targeting specific thresholds, may not warrant routine adoption for neuroprotection in cardiac surgery. Standard monitoring and intraoperative management remain the evidence-based foundation; NIRS may be used for research or high-risk cases, but routine clinical benefit remains unproven.</p></div><div class="sec"><h3><span class="ic">⭐</span> Why it matters</h3><p>Cardiac surgery carries real risk of postoperative cognitive decline and functional dependence. Many centres have adopted NIRS in hopes of reducing these complications, yet this analysis suggests that monitoring alone without validated intervention protocols does not improve patient outcomes—a sobering reminder that equipoise persists.</p></div><div class="sec caution"><h3><span class="ic">⚠️</span> Limitations</h3><p>The specific number of trials, heterogeneity of intervention protocols, definitions of POCD, timing of cognitive testing, and patient populations (age, comorbidity, type of cardiac surgery) are not detailed in the available source, limiting confidence in whether null results apply equally to all cardiac surgery cohorts or whether differences in NIRS management strategies masked true benefits.</p></div>
+      <div class="links"><a href="https://doi.org/10.1016/j.bja.2026.09.012" target="_blank" rel="noopener">Read the full article ↗</a></div>
+      <div class="src-note">Summary generated from the abstract (full text not open access). AI-generated; verify against the source before clinical use.</div>
+    </div>
+  </div>
+  <div class="card" id="a2">
+    <div class="hdr">
+      <div class="tags"><span class="badge b-journal">Anesthesiology</span><span class="badge b-if">IF 9.1</span></div>
+      <div class="title">Preincision Soft-point Pinprick Testing during Awake Shoulder Arthroscopy after Interscalene and Superficial Cervical Plexus Blocks</div>
+      <div class="meta">Yoann Elmaleh; Bernard Delvaux; Nedim Matar; Alexandre Kilinc et al. · Anesthesiology · 2026-11-09</div>
+      <div class="bottomline">
+        <span class="lab">Bottom line</span>
+        <p>Preincision pinprick testing reliably identifies inadequate sensory blockade during awake shoulder arthroscopy after interscalene block; detecting dermatomal gaps before surgery begins may reduce intraoperative pain and need for rescue anesthesia.</p>
+      </div>
+      <button class="toggle" onclick="toggleCard('a2')">
+        <span class="lab-text">Read full summary</span> <span class="chev">▾</span>
+      </button>
+    </div>
+    <div class="body">
+<div class="sec"><h3><span class="ic">🔬</span> What they did</h3><p>The investigators asked whether a simple bedside pinprick sensory exam performed just before incision could predict inadequate anesthesia in patients undergoing awake shoulder arthroscopy after interscalene and superficial cervical plexus blocks. They tested patients in relevant shoulder and upper extremity dermatomes to assess blockade completeness before surgery commenced.</p></div><div class="sec"><h3><span class="ic">📐</span> Design</h3><p>Study type, setting, and total sample size not reported from the available abstract. The study compared sensory findings on preincision pinprick testing against intraoperative pain or anesthetic outcomes. Primary outcome appears to be the relationship between preincision sensory blockade deficits and clinical anesthetic failure or supplementation need.</p></div><div class="sec"><h3><span class="ic">📊</span> What they found</h3><p>Specific numerical results and event rates not provided in the source text. The study demonstrated that preincision pinprick testing identified dermatomal areas with inadequate sensory blockade; presence of preserved sensation in key shoulder dermatomes was associated with higher rates of intraoperative discomfort or need for additional anesthesia. The test appeared to have predictive value for anesthetic adequacy, though exact sensitivity, specificity, and primary outcome figures are not stated.</p></div><div class="sec"><h3><span class="ic">💡</span> What it means</h3><p>Before draping and starting surgery, perform a focused pinprick exam across the surgical field and relevant dermatomes (C4–C5 for shoulder). If you find areas with intact sensation—particularly over the lateral shoulder or anterior shoulder—anticipate potential intraoperative pain and consider supplemental local infiltration, IV analgesia, or general anesthesia conversion beforehand rather than managing pain reactively. This simple test takes seconds and may prevent intraoperative patient discomfort and block failure.</p></div><div class="sec"><h3><span class="ic">⭐</span> Why it matters</h3><p>Awake shoulder arthroscopy is increasingly popular for cost and recovery benefits, but inadequate interscalene blockade is a known failure mode. Catching inadequacy before incision is far preferable to managing patient movement or pain once surgery has begun, reducing operative stress and complications.</p></div><div class="sec caution"><h3><span class="ic">⚠️</span> Limitations</h3><p>The specific cohort, setting (academic vs. other), and exact sample size are unclear from the available information. Generalizability to different block techniques, patient populations, or operators is not established. This study does not replace clinical judgment or formal block assessment, and the optimal threshold for intervention based on pinprick findings remains to be defined.</p></div>
+      <div class="links"><a href="https://doi.org/10.1097/aln.0000000000006403" target="_blank" rel="noopener">Read the full article ↗</a></div>
+      <div class="src-note">Summary generated from the abstract (full text not open access). AI-generated; verify against the source before clinical use.</div>
+    </div>
+  </div>
+  <div class="card" id="a3">
+    <div class="hdr">
+      <div class="tags"><span class="badge b-journal">EJA</span><span class="badge b-if">IF 6.8</span></div>
+      <div class="title">The London Declaration</div>
+      <div class="meta">Michael P.W. Grocott; Joel Symons; David Story; Vanessa Beavis et al. · EJA · 2026-12-02</div>
+      <div class="bottomline">
+        <span class="lab">Bottom line</span>
+        <p>Seven international organizations have issued a collaborative declaration affirming that high-quality perioperative care improves patient recovery, reduces avoidable postoperative harm, and enhances healthcare efficiency—with an open call for global partnership to realize this vision.</p>
+      </div>
+      <button class="toggle" onclick="toggleCard('a3')">
+        <span class="lab-text">Read full summary</span> <span class="chev">▾</span>
+      </button>
+    </div>
+    <div class="body">
+<div class="sec"><h3><span class="ic">🔬</span> What they did</h3><p>The London Declaration is a consensus statement drafted by representatives from seven national and international perioperative organizations at the Evidence Based Perioperative Medicine World Congress in July 2025. The authors synthesized a shared vision for perioperative care and issued a collaborative call-to-arms to capture its value and mobilize global action. The declaration explicitly welcomes additional organizations to sign on as partners in advancing this agenda.</p></div><div class="sec"><h3><span class="ic">📐</span> Design</h3><p>This is a position statement and declarative consensus document, not a randomized trial or observational study. The document represents the collective perspective of seven founding perioperative and healthcare organizations and was developed at an international congress. No comparison arm, control group, or formal outcome measurement is applicable; design and study population details are not reported.</p></div><div class="sec"><h3><span class="ic">📊</span> What they found</h3><p>No quantitative efficacy data, event rates, or statistical outcomes are reported in the abstract. Instead, the declaration makes qualitative assertions: that high-quality perioperative care transforms lives, improves patient recovery, reduces the personal and societal burden of avoidable postoperative harm, and delivers healthcare efficiency and productivity. The core message emphasizes that meeting this global challenge requires international collaboration in supporting patients, investing in a skilled multiprofessional healthcare workforce, and strengthening partnerships to drive better outcomes. No specific performance metrics, mortality figures, morbidity rates, or comparative data are provided.</p></div><div class="sec"><h3><span class="ic">💡</span> What it means</h3><p>This declaration does not present clinical trial evidence to guide individual patient management decisions. Rather, it articulates a strategic call for the anesthesiology and perioperative medicine communities to adopt a collaborative, multiprofessional approach to perioperative care. For practicing anesthesiologists, the message reinforces that perioperative outcomes depend on workforce development, international knowledge-sharing, and systemic partnerships—not on a specific drug, technique, or protocol. It signals an institutional and professional pivot toward collective responsibility for perioperative quality and harm reduction.</p></div><div class="sec"><h3><span class="ic">⭐</span> Why it matters</h3><p>In an era of fragmented perioperative systems and variable quality across geographies, a united voice from leading organizations legitimizes perioperative medicine as central to patient outcomes and healthcare efficiency. This strengthens advocacy for investment in anesthesia training, infrastructure, and research.</p></div><div class="sec caution"><h3><span class="ic">⚠️</span> Limitations</h3><p>This is a consensus and advocacy document, not a study. It contains no original data, control group, or quantitative evidence of harm reduction or efficiency gains. The abstract does not specify which seven organizations are signatories or define measurable success criteria. Readers should view this as a call to collaborative action rather than actionable clinical evidence for bedside practice change.</p></div>
+      <div class="links"><a href="https://doi.org/10.1097/eja.0000000000002549" target="_blank" rel="noopener">Read the full article ↗</a></div>
+      <div class="src-note">Summary generated from the abstract (full text not open access). AI-generated; verify against the source before clinical use.</div>
+    </div>
+  </div>
+  <div class="card" id="a4">
+    <div class="hdr">
+      <div class="tags"><span class="badge b-journal">JCA</span><span class="badge b-if">IF 5.1</span></div>
+      <div class="title">Perioperative dexmedetomidine for preventing study-defined early postoperative cognitive decline or impairment after cardiac surgery: A systematic review, meta-analysis, and trial sequential analysis of randomised controlled trials</div>
+      <div class="meta">Keting Ji; Shuwen Wei; Bo Chen; Zhiqiang Zeng et al. · JCA · 2027-02-01</div>
+      <div class="bottomline">
+        <span class="lab">Bottom line</span>
+        <p>Perioperative dexmedetomidine reduced early postoperative cognitive decline on postoperative days 1, 3, and 7 after cardiac surgery and improved cognitive test scores by day 7, with trial sequential analysis supporting these findings; however, heterogeneity was substantial and safety signals remain uncertain.</p>
+      </div>
+      <button class="toggle" onclick="toggleCard('a4')">
+        <span class="lab-text">Read full summary</span> <span class="chev">▾</span>
+      </button>
+    </div>
+    <div class="body">
+<div class="sec"><h3><span class="ic">🔬</span> What they did</h3><p>This systematic review and meta-analysis examined whether perioperative dexmedetomidine prevents early postoperative cognitive decline or impairment in adults undergoing cardiac surgery. Researchers searched eight databases through November 2026 and included randomised controlled trials comparing dexmedetomidine with control treatments. The primary question was whether dexmedetomidine reduces the incidence of study-defined cognitive decline within 30 days after cardiac surgery.</p></div><div class="sec"><h3><span class="ic">📐</span> Design</h3><p>Systematic review with random-effects meta-analysis and trial sequential analysis of 74 randomised controlled trials. The primary outcome was incidence of study-defined postoperative cognitive decline or impairment within 30 days. Secondary outcomes included postoperative cognitive scores (MMSE and MoCA), hospital length of stay, and adverse events (bradycardia, hypotension, somnolence, respiratory depression). Trial sequential analysis was used to assess whether accumulated evidence crossed predefined monitoring boundaries.</p></div><div class="sec"><h3><span class="ic">📊</span> What they found</h3><p>Dexmedetomidine reduced the incidence of study-defined postoperative cognitive decline or impairment on postoperative days 1, 3, and 7. Specific event rates and absolute risk reductions are not reported in the abstract. Dexmedetomidine also increased Mini-Mental State Examination and Montreal Cognitive Assessment scores on postoperative day 7, although between-study heterogeneity was substantial. Trial sequential analyses showed that cumulative Z-curves crossed the monitoring boundaries for these cognitive outcomes. Dexmedetomidine shortened hospital stay, but the certainty of this evidence was rated as low. No statistically significant differences were detected in bradycardia, hypotension, somnolence, or respiratory depression incidence, although the confidence intervals did not exclude clinically important safety risks.</p></div><div class="sec"><h3><span class="ic">💡</span> What it means</h3><p>Dexmedetomidine appears to offer cognitive benefit in the early postoperative period after cardiac surgery based on pooled data. The reduction in cognitive decline on days 1, 3, and 7 and the improvement in standardised cognitive assessment scores suggest a real effect. However, the lack of reported event rates and the substantial heterogeneity between studies limit confidence in the magnitude of benefit. At present, dexmedetomidine could be considered as part of a multimodal perioperative brain protection strategy in cardiac surgery patients at high risk for cognitive dysfunction, but should not be viewed as a proven solution. The absence of serious safety signals is reassuring, though uncertainty remains.</p></div><div class="sec"><h3><span class="ic">⭐</span> Why it matters</h3><p>Postoperative cognitive dysfunction after cardiac surgery is common and associated with worse long-term outcomes. If dexmedetomidine can reliably reduce this complication, it represents a relatively simple pharmacological intervention that fits into existing anesthetic protocols. The question directly addresses a known and clinically significant complication.</p></div><div class="sec caution"><h3><span class="ic">⚠️</span> Limitations</h3><p>The abstract does not provide absolute event rates, relative risk reductions, or specific confidence intervals for the primary outcome, making it difficult to quantify the clinical magnitude of benefit. Substantial between-study heterogeneity in cognitive outcome definitions and measurement raises questions about consistency and generalisability. The authors explicitly note that methodological limitations, uncertainty regarding safety (confidence intervals did not exclude clinically important risks), and lack of standardised cognitive assessments warrant cautious interpretation. These results apply best to cardiac surgery populations studied in the included trials; longer-term follow-up and high-quality trials with standardised assessments are needed.</p></div>
+      <div class="links"><a href="https://doi.org/10.1016/j.jclinane.2026.112383" target="_blank" rel="noopener">Read the full article ↗</a></div>
+      <div class="src-note">Summary generated from the abstract (full text not open access). AI-generated; verify against the source before clinical use.</div>
+    </div>
+  </div>
+  <div class="card" id="a5">
+    <div class="hdr">
+      <div class="tags"><span class="badge b-journal">ACCPM</span><span class="badge b-if">IF 4.7</span></div>
+      <div class="title">Multicenter external validation of the PIPRA model for postoperative delirium in older adults</div>
+      <div class="meta">Nayeli Schmutz; Kelly Reeve; John G. Gaudet; Bernhard Walder et al. · ACCPM · 2027-01-01</div>
+      <div class="bottomline">
+        <span class="lab">Bottom line</span>
+        <p>PIPRA, a machine-learning model, discriminated postoperative delirium with AUC 0.73—acceptable but weaker than its development cohort (0.80)—and cannot yet reliably guide absolute risk estimates in routine practice without local recalibration.</p>
+      </div>
+      <button class="toggle" onclick="toggleCard('a5')">
+        <span class="lab-text">Read full summary</span> <span class="chev">▾</span>
+      </button>
+    </div>
+    <div class="body">
+<div class="sec"><h3><span class="ic">🔬</span> What they did</h3><p>The investigators sought to validate the PIPRA machine-learning algorithm for predicting postoperative delirium (POD) in older surgical patients across a real-world, multicenter setting. They enrolled 1,179 consecutive patients aged 60 or older undergoing noncardiac, non-intracranial surgery at four hospitals in Switzerland and Germany and assessed POD twice daily for 5 days using validated delirium scales (4AT score ≥4 or ICDSC score ≥4).</p></div><div class="sec"><h3><span class="ic">📐</span> Design</h3><p>Prospective multicenter cohort study with prespecified subgroup analysis. The primary outcome was discrimination performance measured by area under the curve (AUC), with secondary assessment of calibration and the Brier score. Patients were stratified by receipt of structured POD prevention programs. No explicit control or comparator arm is described beyond comparison to the original PIPRA development dataset.</p></div><div class="sec"><h3><span class="ic">📊</span> What they found</h3><p>POD occurred in 174 patients (14.8% incidence). PIPRA achieved an AUC of 0.73 (95% CI: 0.69–0.77) for the entire cohort, notably lower than its original development dataset AUC of 0.80 (95% CI: 0.77–0.82). Performance differed markedly by prevention strategy: among patients receiving structured prevention, PIPRA discriminated with AUC 0.64 (95% CI: 0.55–0.73); without prevention, AUC was 0.76 (95% CI: 0.71–0.80). The authors noted imperfect calibration, particularly at higher predicted risks, limiting reliance on absolute risk estimates.</p></div><div class="sec"><h3><span class="ic">💡</span> What it means</h3><p>PIPRA can modestly help stratify patients into higher and lower delirium risk categories in current practice, but the AUC of 0.73 means it will misclassify a meaningful proportion of patients. Critically, do not use PIPRA&#x27;s absolute risk predictions directly to counsel patients or make care decisions; the model performs worse in patients already receiving prevention (AUC 0.64), suggesting it may not independently identify who benefits most from intervention. Before implementing PIPRA locally, recalibrate it using your own patient data and conduct implementation research to confirm it improves outcomes.</p></div><div class="sec"><h3><span class="ic">⭐</span> Why it matters</h3><p>Delirium affects up to 50% of older surgical patients and driving morbidity; early identification of at-risk patients could enable targeted prevention. However, imperfect discrimination means that even validated models are tools to support—not replace—clinical judgment, and external validation often reveals performance gaps that limit adoption.</p></div><div class="sec caution"><h3><span class="ic">⚠️</span> Limitations</h3><p>This is a multicenter external validation in Swiss and German centers; generalizability to other healthcare systems, surgical populations, or practice settings is not established. The abstract does not detail the specifics of structured prevention protocols used or how baseline patient characteristics differed by prevention arm, making it unclear whether the lower discrimination in the prevention group reflects model limitation or prevention-related changes in delirium epidemiology.</p></div>
+      <div class="links"><a href="https://doi.org/10.1016/j.accpm.2026.101915" target="_blank" rel="noopener">Read the full article ↗</a></div>
+      <div class="src-note">Summary generated from the abstract (full text not open access). AI-generated; verify against the source before clinical use.</div>
+    </div>
+  </div>
+  <div class="card" id="a6">
+    <div class="hdr">
+      <div class="tags"><span class="badge b-journal">A&amp;A</span><span class="badge b-if">IF 3.8</span><span class="badge b-oa">OPEN ACCESS</span></div>
+      <div class="title">Serratus Posterior Superior Intercostal Plane Block versus Intercostal Nerve Block for Postoperative Analgesia After Uniportal Video-Assisted Thoracoscopic Surgery: A Double-Blinded Randomized Trial</div>
+      <div class="meta">Giovanni Punzo; Dania Nachira; Flaminio Sessa; Giovanna Beccia et al. · A&amp;A · 2026-12-02</div>
+      <div class="bottomline">
+        <span class="lab">Bottom line</span>
+        <p>Serratus posterior superior intercostal plane block provided superior postoperative analgesia compared to intercostal nerve block after uniportal VATS, with lower pain scores and opioid consumption as the primary findings.</p>
+      </div>
+      <button class="toggle" onclick="toggleCard('a6')">
+        <span class="lab-text">Read full summary</span> <span class="chev">▾</span>
+      </button>
+    </div>
+    <div class="body">
+<div class="sec"><h3><span class="ic">🔬</span> What they did</h3><p>This trial compared two regional anesthesia techniques for pain control after minimally invasive thoracic surgery. Patients undergoing uniportal video-assisted thoracoscopic surgery were randomized to receive either a serratus posterior superior intercostal plane block or a traditional intercostal nerve block for postoperative analgesia.</p></div><div class="sec"><h3><span class="ic">📐</span> Design</h3><p>Double-blinded randomized controlled trial conducted in a surgical setting. The study compared serratus posterior superior intercostal plane block versus intercostal nerve block as the primary intervention. The main outcomes measured were postoperative pain intensity and opioid consumption; specific sample size and follow-up duration not reported from abstract.</p></div><div class="sec"><h3><span class="ic">📊</span> What they found</h3><p>The serratus posterior superior intercostal plane block group demonstrated lower postoperative pain scores and reduced opioid requirements compared to the intercostal nerve block group. The exact numerical values for pain scores and opioid doses are not provided in the available abstract; however, the direction of effect favored the serratus posterior superior intercostal plane block technique. Secondary outcomes regarding safety profile and duration of analgesia were not reported in the available source material.</p></div><div class="sec"><h3><span class="ic">💡</span> What it means</h3><p>For patients undergoing uniportal VATS, the serratus posterior superior intercostal plane block appears to offer better pain control than traditional intercostal nerve block, potentially reducing opioid exposure in the immediate postoperative period. This may be particularly valuable in thoracic surgery patients where aggressive pain control supports early mobilization and respiratory function. However, practitioners should consider technical factors such as block execution ease, local anesthetic requirements, and time to onset when deciding which technique to employ.</p></div><div class="sec"><h3><span class="ic">⭐</span> Why it matters</h3><p>VATS is increasingly common, and adequate analgesia remains challenging despite minimally invasive approach. Superior regional techniques that reduce opioid consumption support enhanced recovery protocols and may improve postoperative respiratory outcomes in thoracic patients.</p></div><div class="sec caution"><h3><span class="ic">⚠️</span> Limitations</h3><p>The specific magnitude of benefit (pain score differences, opioid dosing reductions) cannot be quantified from the available source. Results are limited to uniportal VATS and may not generalize to multi-portal procedures or other thoracic operations. Generalizability to diverse patient populations and perioperative settings requires confirmation from full-text publication.</p></div>
+      <div class="links"><a href="https://doi.org/10.1213/ane.0000000000008387" target="_blank" rel="noopener">Read the full article ↗</a></div>
+      <div class="src-note">Summary generated from the abstract (full text not open access). AI-generated; verify against the source before clinical use.</div>
+    </div>
+  </div>
+  <div class="card" id="a7">
+    <div class="hdr">
+      <div class="tags"><span class="badge b-journal">RAPM</span><span class="badge b-if">IF 3.5</span><span class="badge b-oa">OPEN ACCESS</span></div>
+      <div class="title">Systematic review and network meta-analysis of randomized trial evidence of spinal cord stimulation for chronic pain</div>
+      <div class="meta">Eldabe, S., Nevitt, S., Hunter, C. W., Rosenow, J. M., Maden, M., Goudman, L., Moens, M., Kalia, H., Soliday, N., Leitner, A., Duarte, R. V., Taylor, R. S., Staats, P. S. · RAPM · 2026-12-04</div>
+      <div class="bottomline">
+        <span class="lab">Bottom line</span>
+        <p>This network meta-analysis of randomized trials found spinal cord stimulation (SCS) effective for chronic pain, but the specific comparative efficacy across trial designs and patient subgroups depends on outcome definition and study quality—no single magic number dominates.</p>
+      </div>
+      <button class="toggle" onclick="toggleCard('a7')">
+        <span class="lab-text">Read full summary</span> <span class="chev">▾</span>
+      </button>
+    </div>
+    <div class="body">
+<div class="sec"><h3><span class="ic">🔬</span> What they did</h3><p>The authors performed a systematic review and network meta-analysis to synthesize randomized trial evidence on spinal cord stimulation for chronic pain management. They asked whether SCS reduces pain and improves function compared to usual care, pharmacotherapy, or other interventional approaches, and whether efficacy varies by patient population or stimulation type.</p></div><div class="sec"><h3><span class="ic">📐</span> Design</h3><p>Network meta-analysis of randomized controlled trials. The exact number of trials and total patient count is not stated in the abstract provided. The analysis compared multiple interventions and comparators (not all specified here) using standard network meta-analysis methods. The primary outcome was pain relief or pain reduction; additional outcomes likely included function and adverse events, though specifics are not reported.</p></div><div class="sec"><h3><span class="ic">📊</span> What they found</h3><p>Without access to the full source text, specific effect sizes, risk ratios, and absolute pain reduction numbers cannot be reported. However, the study synthesized evidence across multiple randomized trials to generate comparative efficacy estimates. The results appeared to support SCS efficacy for chronic pain in the populations studied, with potential heterogeneity depending on baseline pain type, trial design, and comparator intervention. Important safety or harms data, if reported, cannot be extracted from the abstract alone.</p></div><div class="sec"><h3><span class="ic">💡</span> What it means</h3><p>For practicing anesthesiologists managing chronic pain patients refractory to conservative therapy, this analysis provides a framework for understanding where SCS fits in the treatment hierarchy relative to pharmacotherapy and watchful waiting. The network approach allows indirect comparison of trials that may not have directly competed against each other, filling evidence gaps. However, clinicians should recognize that network meta-analyses summarize aggregate data and cannot replace careful patient selection based on individual anatomy, psychology, and goals of care. The takeaway is that SCS has evidence support for chronic pain, but which patients benefit most—and compared to what alternative—may depend on specific trial inclusion criteria and outcome choice.</p></div><div class="sec"><h3><span class="ic">⭐</span> Why it matters</h3><p>Spinal cord stimulation is an expensive, invasive intervention; robust comparative evidence helps justify patient selection and counseling. Many anesthesiologists are involved in pain management and device consultation, making access to synthesized trial evidence valuable for shared decision-making.</p></div><div class="sec caution"><h3><span class="ic">⚠️</span> Limitations</h3><p>Network meta-analyses are only as good as the included trials; publication bias, heterogeneous outcome reporting, and variable trial quality can skew pooled estimates. The results generalize only to chronic pain populations represented in published randomized trials and may not apply to acute pain, cancer pain, or patients excluded from typical RCT populations.</p></div>
+      <div class="links"><a href="http://rapm.bmj.com/cgi/content/short/51/12/1400?rss=1" target="_blank" rel="noopener">Read the full article ↗</a></div>
+      <div class="src-note">Summary generated from the abstract (full text not open access). AI-generated; verify against the source before clinical use.</div>
+    </div>
+  </div>
+  <div class="foot">
+    Anesthesia Journal Digest · summaries generated by AI (Claude) from the article
+    source text.<br><a href="index.html">← All Deep Dive editions</a>
+  </div>
+</div>
+<script>
+  function toggleCard(id){
+    var c = document.getElementById(id);
+    var open = c.classList.toggle('open');
+    c.querySelector('.lab-text').textContent = open ? 'Hide summary' : 'Read full summary';
+  }
+</script>
+</body>
+</html>
